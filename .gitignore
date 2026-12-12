@@ -1,0 +1,90 @@
+
+# ==========================================
+# CIRCUVIA AI - Git Ignore
+# ==========================================
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!.env.example
+
+# Node.js
+node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Build output
+dist/
+build/
+coverage/
+
+# Machine learning model weights
+*.pth
+*.pt
+*.onnx
+*.h5
+*.keras
+*.pkl
+*.joblib
+
+# Datasets - do not upload training datasets
+datasets/*
+!datasets/README.md
+
+# Python test and cache files
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Local IDE settings
+.vscode/
+.idea/
+
+# Local temporary folders
+.freebuff/
+
+# Local databases and database backups
+*.db
+*.sqlite
+*.sqlite3
+*.sqlitedb
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Uploaded user content
+backend/uploads/
+
+# Generated ML outputs and experiment results
+ml/waste_classification/outputs/
+
+# Generated dataset audit files
+ml/waste_classification/*duplicates*.csv
+ml/waste_classification/*review*.jpg
+ml/waste_classification/*review*.png
